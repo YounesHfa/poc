@@ -1,3 +1,3 @@
-output "message" {
-  value = "local_tasks module executed"
+output "command_run" {
+  value = var.command
 }
